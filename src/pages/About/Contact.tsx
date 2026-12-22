@@ -14,14 +14,14 @@ const OFFICES = [
   {
     title: 'Branch Office',
     address: 'Kawasan Industri KIIC East Ecospace II No. 2 Karawang 41361 Jawa Barat, Indonesia',
-    qrUrl: 'https://api.qrserver.com/v1/create-qr-code/?size=130x130&data=https://maps.app.goo.gl/mj6fnLFTsuHzTGke6',
-    mapsUrl: 'https://maps.app.goo.gl/mj6fnLFTsuHzTGke6',
+    qrUrl: 'https://api.qrserver.com/v1/create-qr-code/?size=130x130&data=https://maps.app.goo.gl/QTRJGVACb8RgfzYd8',
+    mapsUrl: 'https://maps.app.goo.gl/QTRJGVACb8RgfzYd8',
   },
   {
     title: 'Branch Office',
     address: 'KEK Industropolis Batang (KITB), Gedung Pengelola Lt.3, Gringsing, Kab. Batang, Jawa Tengah 51281',
-    qrUrl: '/images/qr-branch-batang.png',
-    mapsUrl: 'https://maps.app.goo.gl/WNvJLyNNkF9wDBTJ9',
+    qrUrl: 'https://api.qrserver.com/v1/create-qr-code/?size=130x130&data=https://maps.app.goo.gl/Y99KrA3UNFDD3fSh8',
+    mapsUrl: 'https://maps.app.goo.gl/Y99KrA3UNFDD3fSh8',
   },
   {
     title: 'Site Office',
